@@ -1,5 +1,10 @@
 # Cambios
 
+## v1.5.1 — 2026-12-02
+
+- Plater: los nombres de los jugadores enemigos salen en rojo de enemigo, no en su color de clase (los aliados siguen en color de clase).
+- Plater: los jugadores enemigos tienen la misma separación entre nombre y barra que el resto de placas (su nombre estaba 2 px más bajo).
+
 ## v1.5.0 — 2026-11-17
 
 - Plater: los **puntos de combo** (y otros recursos de Plater) van entre el nombre y las auras de tu objetivo; sin puntos, las auras bajan y no queda hueco. Los puntos vacíos se ocultan (forzado sobre el perfil).

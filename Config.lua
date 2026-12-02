@@ -65,9 +65,10 @@ ns.Config = {
 	-- Se fuerzan encima del perfil TomasUI de Plater al entrar al juego
 	platerOverrides = {
 		['plate_config.friendlyplayer.actorname_use_class_color'] = true, -- nombres de aliados en color de clase
-		['plate_config.enemyplayer.actorname_use_class_color'] = true, -- y de enemigos
+		['plate_config.enemyplayer.actorname_use_class_color'] = false, -- enemigos: nombre en rojo de enemigo, no en color de clase
 		['plate_config.friendlyplayer.show_guild_name'] = true, -- hermandad bajo el nombre (aliados)
 		['plate_config.enemyplayer.show_guild_name'] = true, -- y enemigos
+		['plate_config.enemyplayer.actorname_text_anchor.y'] = 0, -- misma separación nombre-barra que el resto de placas (estaba en -2)
 		['resources_settings.global_settings.show_depleted'] = false, -- puntos de combo: solo los que tienes, sin huecos vacíos
 	},
 
